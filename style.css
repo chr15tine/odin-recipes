@@ -1,0 +1,221 @@
+@font-face {
+    font-family: 'Canopee';
+    src: url("./fonts/Canopee.otf") format("otf");
+    font-weight: normal;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+@font-face {
+    font-family: 'GT-Walsheim Regular';
+    src: url("./fonts/GT-Walsheim-Trial/GT-Walsheim-Regular-Trial.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+@font-face {
+    font-family: 'GT-Walsheim Medium';
+    src: url("./fonts/GT-Walsheim-Trial/GT-Walsheim-Medium-Trial.woff2") format("woff2");
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+        background-color: #F1F1F0;
+    }
+
+a:hover, a:visited, a:link, a:active
+{
+    display: inline-block;   
+    color: #222222;   
+    text-decoration: none
+}
+
+h1 {
+    font-family: 'Canopee';
+    font-size: 96px;
+    font-weight: 200;
+    margin-bottom: 48px;
+}
+
+h3 {
+    font-family: 'Canopee';
+    font-size: 40px;
+    font-weight: 200;
+    margin-bottom: 24px;
+}
+
+h6 {
+    font-family: 'GT-Walsheim Regular';
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+p {
+    font-family: 'GT-Walsheim Regular';
+    font-size: 12px;
+    font-weight: regular;
+    color: #898989;
+    line-height: 1.4;
+}
+
+.serving-size p {
+    font-size: 16px;
+}
+
+.recipe-header p {
+   font-size: 14px; 
+   line-height: 1.6;
+}
+
+ul {
+  list-style-type: none;
+  width: 576px;
+  row-gap: 8px;
+}
+
+ol {
+    list-style-position: inside;
+    width: 576px;
+    row-gap: 8px;
+}
+
+ol li {
+    font-family: 'GT-Walsheim Regular';
+    font-size: 16px;
+    font-weight: regular;
+    color: #898989;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+ul li {
+    font-family: 'GT-Walsheim Regular';
+    font-size: 16px;
+    font-weight: regular;
+    color: #898989;
+    height: 40px;
+    margin-bottom: 16px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.cake-home {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+.cake-recipe-home {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%)
+}
+
+.gridcontainer {
+    max-width: 992px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 48px;
+    column-gap: 48px;
+}
+
+.cake-details {
+    width: 160px;
+    height: 96px;
+    padding: 8px;
+}
+
+.cake-option img {
+    width: 112px;
+    height: 112px;
+    margin-bottom: 8px;
+}
+
+.cake-details img {
+    width: 112px;
+    height: 112px;
+    margin-bottom: 8px;
+}
+
+.recipe-header img {
+    width: 100%;
+    max-height: 416px;
+    margin-bottom: 64px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.ingredient-image img {
+    max-width: 40px;
+    max-height: 40px;
+}
+
+.recipe-header {
+    margin-bottom: 64px;
+}
+
+.ingredient-heading {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 48px;
+    margin-bottom: 40px;
+}
+
+.ingredient-title {
+    width: 264px;
+}
+
+.cake-ingredient-name {
+    width: 368px;
+}
+
+.serving-size {
+    width: 160px;
+}
+
+.ingredient-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 48px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.box-space {
+    width: 264px;
+}
+
+.ingredient-all-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 48px;
+}
+
+.ingredient-image {
+    width: 56px;
+    height: 48px;
+}
+
+.ingredient-name {
+    width: 264px;
+    align-content: center;
+}
+
+.ingredient-amount {
+    width: 160px;
+    align-content: center;
+}
+
